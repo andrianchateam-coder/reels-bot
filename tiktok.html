@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reels Bot — TikTok</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+<style>
+.code { font: 15px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-all; background: var(--card);
+        border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin: 12px 0; }
+button { font: inherit; font-weight: 600; padding: 12px 18px; border-radius: 10px; border: 0; background: var(--accent);
+         color: #fff; cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+<h1>Reels Bot × TikTok</h1>
+<div id="ok" hidden>
+  <p>Почти готово. Скопируй код и отправь его боту <a href="https://t.me/ANDRIAN_reels_bot">@ANDRIAN_reels_bot</a>
+  одним сообщением.</p>
+  <div class="code" id="code"></div>
+  <button id="copy" type="button">Скопировать код</button>
+  <p class="muted">Copy this code and send it to the Telegram bot to finish connecting TikTok. The code works once and
+  only for a few minutes.</p>
+</div>
+<div id="err" hidden>
+  <p>TikTok не дал доступ: <span id="why"></span>. Вернись в бота и начни подключение заново.</p>
+</div>
+<div id="none" hidden>
+  <p>Эта страница открывается после входа в TikTok из бота. Начни подключение в боте: команда /tiktok.</p>
+</div>
+<footer><a href="./">Reels Bot</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var code = q.get("code"), err = q.get("error"), state = q.get("state") || "";
+  if (code) {
+    var text = state ? code + " " + state : code;
+    document.getElementById("code").textContent = text;
+    document.getElementById("ok").hidden = false;
+    document.getElementById("copy").onclick = function () {
+      var done = function () { document.getElementById("copy").textContent = "Скопировано ✓"; };
+      if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done, function () {}); }
+    };
+  } else if (err) {
+    document.getElementById("why").textContent = q.get("error_description") || err;
+    document.getElementById("err").hidden = false;
+  } else {
+    document.getElementById("none").hidden = false;
+  }
+})();
+</script>
+</body>
+</html>

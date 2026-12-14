@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reels Bot — Privacy Policy</title>
+<meta name="description" content="Privacy Policy of Reels Bot.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<h1>Privacy Policy</h1>
+<p class="muted">Reels Bot · Effective date: 14 December 2026</p>
+
+<p>Reels Bot ("the bot") is a private Telegram tool operated by its owner, the holder of the Instagram account
+@chernyshev_andrian, to prepare the owner's own short videos and publish them to the owner's own social media accounts.
+This policy explains what data the bot accesses and how it is used.</p>
+
+<h2>1. Who can use the bot</h2>
+<p>Only the owner's Telegram account. The bot is not offered to the public and does not access any other people's
+accounts or data.</p>
+
+<h2>2. Data the bot accesses</h2>
+<ul>
+<li><b>Videos and texts provided by the owner</b> — files from the owner's Google Drive links and messages to the bot.</li>
+<li><b>YouTube</b> — when the owner connects a YouTube channel through Google sign-in, the bot receives permission
+(YouTube Data API, scope <code>https://www.googleapis.com/auth/youtube</code>) to upload videos to that channel and to read
+the channel's name. The bot does not read the channel's other videos, comments, subscribers, analytics or any data of
+other users.</li>
+<li><b>Instagram</b> — the bot publishes to the owner's Instagram account through Meta's official Instagram API.</li>
+<li><b>TikTok</b> — when the owner connects a TikTok account through TikTok Login Kit, the bot receives the scopes
+<code>user.info.basic</code> (to show the connected account's name and avatar to the owner) and <code>video.upload</code>
+(to send the owner's approved videos to the owner's TikTok inbox as drafts; the owner finishes and posts them in the
+TikTok app). The bot does not read the owner's other TikTok videos, followers, messages or any data of other users.</li>
+</ul>
+
+<h2>3. How the data is used</h2>
+<ul>
+<li>Videos are uploaded to YouTube only after the owner has approved them in the bot, with the title, description and
+tags taken from the approved post.</li>
+<li>The channel name (YouTube) and display name and avatar (TikTok) are shown to the owner in the bot to confirm which
+account is connected.</li>
+<li>Videos are sent to TikTok only after the owner has approved them in the bot, and only as drafts in the owner's
+TikTok inbox; nothing is posted on TikTok without the owner completing the post in the TikTok app.</li>
+<li>Transcripts and frames of the owner's own videos are processed with Anthropic's Claude API to suggest edits,
+subtitles and captions. No data received from Google or TikTok APIs (such as access tokens or account data) is sent to Claude.</li>
+<li>Data is not sold, not used for advertising, and not shared with anyone except the platforms the owner publishes to
+(Google/YouTube, Meta/Instagram, TikTok) as needed to publish.</li>
+</ul>
+<p>Reels Bot's use and transfer to any other app of information received from Google APIs will adhere to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>4. Storage and security</h2>
+<p>Google, TikTok and Instagram access tokens and the owner's videos are stored only on the owner's private server and
+are not published anywhere. The owner can delete them at any time; disconnecting YouTube or TikTok in the bot deletes
+the stored tokens of that service.</p>
+
+<h2>5. Revoking access</h2>
+<p>Access to YouTube can be revoked at any time in
+<a href="https://myaccount.google.com/permissions">Google account permissions</a>, access to TikTok — in the TikTok app
+(Settings and privacy → Security → Apps and services), and both — with the «Отключить» button in the bot.
+After that the bot can no longer upload to that account.</p>
+
+<h2>6. Platform terms</h2>
+<p>The bot uses YouTube API Services. By connecting a YouTube channel you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and your data is also handled according to the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>. TikTok features are subject to the
+<a href="https://www.tiktok.com/legal/terms-of-service">TikTok Terms of Service</a>. See also the
+<a href="terms.html">Reels Bot Terms of Service</a>.</p>
+
+<h2>7. Changes and contact</h2>
+<p>This policy may be updated; the effective date above shows the latest version. Questions:
+<a href="mailto:andrianch.ateam@gmail.com">andrianch.ateam@gmail.com</a>.</p>
+
+<h2>Кратко по-русски</h2>
+<p>Бот личный: им пользуется только владелец. Доступ к YouTube нужен только чтобы загружать одобренные владельцем ролики
+на его канал и показывать название канала; доступ к TikTok — чтобы отправлять одобренные ролики владельцу в черновики
+TikTok и показывать имя аккаунта. Данные не продаются и никому не передаются, кроме самих площадок для
+публикации; расшифровки и кадры видео владельца обрабатываются Claude (Anthropic) для монтажа и описаний, данные Google и TikTok
+туда не передаются. Ключи доступа хранятся только на личном сервере владельца. Отозвать доступ можно в настройках
+Google-аккаунта или кнопкой «Отключить» в боте.</p>
+
+<footer>Contact: <a href="mailto:andrianch.ateam@gmail.com">andrianch.ateam@gmail.com</a></footer>
+</main>
+</body>
+</html>
